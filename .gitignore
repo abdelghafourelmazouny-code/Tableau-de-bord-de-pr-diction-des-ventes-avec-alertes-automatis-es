@@ -1,0 +1,11 @@
+# Environnement virtuel
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Configuration réelle des e-mails (identifiants : ne jamais la partager)
+.env
